@@ -1,0 +1,25 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Local sales data
+apex_sales_raw_data.csv
+apex_sales_clean.csv
+data/raw/
+data/processed/
+
+# Local settings and secrets
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
